@@ -72,7 +72,7 @@ wp.element.createElement( PostControl, {
     value: value,
     onChange: function( value ) { setAttributes( { value: value } ) },
     btnText: __( 'Select Page' ),
-    postSelectProps: { postType: 'page },
+    postSelectProps: { postType: 'page' },
 } );
 ```
 
