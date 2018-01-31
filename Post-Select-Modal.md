@@ -1,0 +1,80 @@
+![image](https://user-images.githubusercontent.com/494927/35505702-d334667e-04de-11e8-8afc-4e21b1f83138.png)
+
+**Usage**
+
+There are 2 components you can use for this. 
+
+* Simple button component. 
+* Inspector
+
+## Button Component Usage Instructions.
+
+![image](https://user-images.githubusercontent.com/494927/35620116-ff991d00-0677-11e8-8824-2d5a46618184.png)
+
+The components are available globally as `window.hm.components`  Its probably worth creating a reference to make this easier to use.
+
+You can then use this component exactly as you would any other react component. 
+
+```js
+// ES6
+const { PostSelectButton } = hm.components;
+
+<PostSelectButton 
+    value={ value }
+    onSelect={ value => setAttributes( { value } ) }
+    postType="page" 
+    btnProps={ { isLarge: true } }
+/>
+
+// ES5
+var PostSelectButton = hm.components.PostSelectButton;
+
+wp.element.createElement( PostSelectButton, {
+    value: value,
+    onSelect: function( value ) { setAttributes( { value: value } ) }, 
+    postType: 'page',
+    btnProps: { isLarge: true }, 
+} );
+```
+
+**Prop Types**
+* **onSelect** Function. Required. Called when the 'select' button is clicked and posts are selected.
+* **postType** String. Post type. Supports a single custom post types as long as they are configured to show in the REST API. 
+* **btnProps** Object. Optional. Props passed to the Gutenberg core Button component. Refer to the documentation/code for that component for more info on what is supported. 
+* **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so unless you need to change this, don't worry about seeting this property. Each item in the filters array needs the following data `{ slug: 'publisher', 'label': 'Publishers', rest: 'publisher' }`
+
+**Notes**
+* By default the button has no appearance. To make your button look like a button, you need to pass the `isLarge: true` to the `buttonProps` prop. The default setting (button has no appearance) is useful if you want to make an image or preview of your post clickable. 
+
+## Post Select Sidebar Control
+
+![image](https://user-images.githubusercontent.com/494927/35620147-1f5e53b2-0678-11e8-9bbf-664448995e5b.png)
+
+Sidebar controls are also available globally, as `window.hm.controls`. Its probably worth creating a reference to keep your code simpler.
+
+```js
+// ES6
+const { PostControl } = hm.controls;
+
+<PostControl
+    label={ __( 'Linked Page.' ) }
+    value={ value }
+    onChange={ value => setAttributes( value ) }
+    btnText={ __( 'Select Page' ) }
+    postSelectProps={ { postType: 'page' } }
+/>
+
+// ES5
+var PostControl = hm.controls.PostControl;
+
+wp.element.createElement( PostControl, {
+    label: __( 'Linked Page.' ),
+    value: value,
+    onChange: function( value ) { setAttributes( { value: value } ) },
+    btnText: __( 'Select Page' ),
+    postSelectProps: { postType: 'page },
+} );
+```
+
+**Notes**
+* **postSelectProps** are just the props passed to the post select button. Refer to the component docs for more info on what is supported. 
