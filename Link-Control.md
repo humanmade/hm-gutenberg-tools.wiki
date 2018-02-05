@@ -1,5 +1,3 @@
-## Link Control.
-
 These control components are intended for use in the block InspectorControls. This is the advanced block settings UI and appears in the sidebar.
 
 ![image](https://user-images.githubusercontent.com/494927/35820246-f0eff052-0a9c-11e8-9bca-c4e00bc18e50.png)
