@@ -20,23 +20,29 @@ You can then use this component exactly as you would any other react component.
 ```js
 // ES6
 const { PostSelectButton } = hm.components;
+const { attributes, setAttributes } = props;
 
 <PostSelectButton 
-    value={ value }
-    onSelect={ value => setAttributes( { value } ) }
+    value={ attributes.postIds }
+    onSelect={ posts => setAttributes( { postIds: posts.map( p => p.id ) } ) }
     postType="page" 
     btnProps={ { isLarge: true } }
-/>
+>
+    { __( 'Button text' ) }
+</PostSelectButton>
 
 // ES5
 var PostSelectButton = hm.components.PostSelectButton;
 
 wp.element.createElement( PostSelectButton, {
-    value: value,
-    onSelect: function( value ) { setAttributes( { value: value } ) }, 
+    value: props.attributes.postIds,
+    // Note - the full post object is passed to the callback. But its best if you only store the post IDs. However you may want to use the other data to display a preview.
+    onSelect: function( posts ) { props.setAttributes( { postIds: _.map( posts, function( post ) {
+        return post.id;
+    } } ) }, 
     postType: 'page',
     btnProps: { isLarge: true }, 
-} );
+}, __( 'Button Text' ) );
 ```
 
 **Prop Types**
