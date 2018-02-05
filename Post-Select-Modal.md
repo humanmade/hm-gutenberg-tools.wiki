@@ -7,7 +7,7 @@ The post select component allows you to have a button (or clickable area) that o
 There are 2 components you can use for this. 
 
 * Simple button component. 
-* Inspector
+* Inspector control.
 
 ## Button Component Usage Instructions.
 
