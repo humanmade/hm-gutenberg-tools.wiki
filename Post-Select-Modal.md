@@ -1,6 +1,6 @@
-![image](https://user-images.githubusercontent.com/494927/35505702-d334667e-04de-11e8-8afc-4e21b1f83138.png)
-
 The post select component allows you to have a button (or clickable area) that opens a media-modal like UI for finding and selecting posts. It supports browsing, searching and filtering of posts shown. You can configure it to support different post types, and the number of posts it supports. You can also specify the order of the selected posts.
+
+![image](https://user-images.githubusercontent.com/494927/35505702-d334667e-04de-11e8-8afc-4e21b1f83138.png)
 
 **Usage**
 
