@@ -36,7 +36,6 @@ var PostSelectButton = hm.components.PostSelectButton;
 
 wp.element.createElement( PostSelectButton, {
     value: props.attributes.postIds,
-    // Note - the full post object is passed to the callback. But its best if you only store the post IDs. However you may want to use the other data to display a preview.
     onSelect: function( posts ) { props.setAttributes( { postIds: _.map( posts, function( post ) {
         return post.id;
     } } ) }, 
@@ -52,6 +51,7 @@ wp.element.createElement( PostSelectButton, {
 * **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so unless you need to change this, don't worry about seeting this property. Each item in the filters array needs the following data `{ slug: 'publisher', 'label': 'Publishers', rest: 'publisher' }`
 
 **Notes**
+* The onSelect callback receives full post objects. But the value prop expects ID's only. You may want to use the data available in the full post object to render a preview, but you probably don't want to store all this data - you only really need the post IDs. If you do this, you can use the Gutenberg component `withAPIData` to retrieve the full post data again.
 * By default the button has no appearance. To make your button look like a button, you need to pass the `isLarge: true` to the `buttonProps` prop. The default setting (button has no appearance) is useful if you want to make an image or preview of your post clickable. 
 
 ## Post Select Sidebar Control
