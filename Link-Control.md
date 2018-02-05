@@ -8,7 +8,7 @@ The link control is just a wrapper for the core Gutenberg URL input component. T
 
 ## Usage
 
-```
+```js
 // ES6
 const { InspectorControls } = wp.blocks;
 const { LinkControl } = hm.controls;
