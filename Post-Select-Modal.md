@@ -56,6 +56,8 @@ wp.element.createElement( PostSelectButton, {
 
 ## Post Select Sidebar Control
 
+This component is just a wrapper around the button component intended for use in the block InspectorControls. This is the advanced block settings UI and appears in the sidebar. 
+
 ![image](https://user-images.githubusercontent.com/494927/35620147-1f5e53b2-0678-11e8-9bbf-664448995e5b.png)
 
 Sidebar controls are also available globally, as `window.hm.controls`. Its probably worth creating a reference to keep your code simpler.
