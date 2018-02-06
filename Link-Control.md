@@ -2,7 +2,7 @@ These control components are intended for use in the advanced block settings UI 
 
 ![image](https://user-images.githubusercontent.com/494927/35820246-f0eff052-0a9c-11e8-9bca-c4e00bc18e50.png)
 
-The link control is just a wrapper for the core Gutenberg URL input component. The only difference is that its wrapped up into a component that follows the same UI pattern as other sidebar controls e.g. `wp.blocks.InspectorControls.TextControl`.
+The link control is just a wrapper for the core Gutenberg URL input component. The only difference is the visual appearance and API is more aligned with other sidebar controls such as the [`TextControl`](https://github.com/WordPress/gutenberg/blob/20d0a13add9aee46bc1915b03d0e83221bbaa737/blocks/inspector-controls/text-control/index.js).
 
 ## Usage
 
