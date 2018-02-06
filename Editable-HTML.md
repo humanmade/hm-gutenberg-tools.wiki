@@ -1,4 +1,4 @@
-The core Gutenberg Editable component is great, but has some limitations. One of which is that you can't store your attribute data as a string. However you might need to do this if you're rendering your block in PHP.
+The core Gutenberg Editable component is great, but it doesn't allow you to store your attribute data as a string. However you might need to do this if you're rendering your block in PHP.
 
 This block is a wrapper for the core Gutenberg editable component, that allows you to store the data as a string, and it will handle converting it into a format the Editable component can work with. 
 
