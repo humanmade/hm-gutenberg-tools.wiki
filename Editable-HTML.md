@@ -1,3 +1,7 @@
+**DEPRECATED**
+
+This component is now deprecated. You can use the core `wp.editor.RichText` component and set the `format` prop to `string`.
+
 The core Gutenberg Editable component is great, but it doesn't allow you to store your attribute data as a string. However you might need to do this if you're rendering your block in PHP.
 
 This block is a wrapper for the core Gutenberg editable component, that accepts a value as a string (that contains HTML) instead of an array (of react components). It will handle converting your value into a format the Editable component can work with. 
