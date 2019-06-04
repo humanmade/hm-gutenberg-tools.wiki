@@ -1,5 +1,7 @@
 The Image Control is intended for use within the advanced block controls, as a child of the `InspectControls` element.
 
+https://user-images.githubusercontent.com/494927/58872924-06a61780-86bd-11e9-9558-4fa430640f7c.png
+
 This control allows users to select an image, remove a selected image or change a selected image. A small preview of the image is also shown. It is styled appropriately for use in the sidebar, alongside other core controls such as `wp.components.TextControl`.
 
 Example usage: 
