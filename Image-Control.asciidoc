@@ -1,1 +1,27 @@
-// WIP
+The Image Control is intended for use within the advanced block controls, as a child of the `InspectControls` element.
+
+This control allows users to select an image, remove a selected image or change a selected image. A small preview of the image is also shown. It is styled appropriately for use in the sidebar, alongside other core controls such as `wp.components.TextControl`.
+
+Example usage: 
+
+```
+// ES6
+const { ImageControl } = window.hm.controls;
+
+<ImageControl
+	label={ 'Image' }
+	help={ 'Some more description text' }
+	value={ attributes.image.id }
+	onChange: image => setAttributes( image } ),
+/>
+
+// ES5
+var el = wp.element.createElement;
+var ImageControl = window.hm.controls.ImageControl;
+
+el( ImageControl, {
+	label: 'Image',
+	help: 'Some more description text',
+	value: attributes.image ? attributes.image.id : 0,
+	onChange: function( image ) { setAttributes( { image: image } ) },
+} )
