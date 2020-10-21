@@ -44,7 +44,7 @@ wp.element.createElement( PostSelectButton, {
 * **postType** String. Post type. Supports a single custom post types as long as they are configured to show in the REST API. 
 * **maxPosts** Number. Default 1. Maximum number of posts that can be selected.
 * **btnProps** Object. Optional. Props passed to the Gutenberg core Button component. Refer to the documentation/code for that component for more info on what is supported. 
-* **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so unless you need to change this, don't worry about seeting this property. Each item in the filters array needs the following data `{ slug: 'publisher', 'label': 'Publishers', rest: 'publisher' }`
+* **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so often not necessary to pass this. e.g. `termFilters: [ 'category' ]`
 
 **Notes**
 * The onSelect callback receives full post objects. But the value prop expects ID's only. You may want to use the data available in the full post object to render a preview, but you probably don't want to store all this data - you only really need the post IDs. If you do this, you can use the Gutenberg component `withAPIData` to retrieve the full post data again.
