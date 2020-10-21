@@ -1,4 +1,4 @@
-This component is just a wrapper around the [post select button component](https://github.com/humanmade/hm-gutenberg-tools/wiki/Post-Select-Button) intended for use as a child of an `InspectorControls` component. This is the advanced block settings UI and appears in the sidebar. 
+This component is just a wrapper around the [post select button component](https://github.com/humanmade/hm-gutenberg-tools/wiki/Post-Select-Button) but styled to fit within a block or plugin sidebar.
 
 ![image](https://user-images.githubusercontent.com/494927/35620147-1f5e53b2-0678-11e8-9bbf-664448995e5b.png)
 
