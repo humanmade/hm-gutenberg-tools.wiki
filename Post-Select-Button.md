@@ -41,7 +41,7 @@ wp.element.createElement( PostSelectButton, {
 
 **Prop Types**
 * **onSelect** Function. Required. Called when the 'select' button is clicked and posts are selected.
-* **postType** String. Post type. Supports a single custom post types as long as they are configured to show in the REST API. 
+* **postType** String or Array. Post type. e.g. `postType: 'post'` or `postType: [ 'page', 'post' ]`
 * **maxPosts** Number. Default 1. Maximum number of posts that can be selected.
 * **btnProps** Object. Optional. Props passed to the Gutenberg core Button component. Refer to the documentation/code for that component for more info on what is supported. 
 * **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so often not necessary to pass this. e.g. `termFilters: [ 'category' ]`
