@@ -47,5 +47,5 @@ wp.element.createElement( PostSelectButton, {
 * **termFilters** Array. What taxonomy filters are supported in the browse view. If not provided, this defaults to all public taxonomies for this post type, so often not necessary to pass this. e.g. `termFilters: [ 'category' ]`
 
 **Notes**
-* The onSelect callback receives full post objects. But the value prop expects ID's only. You may want to use the data available in the full post object to render a preview, but you probably don't want to store all this data - you only really need the post IDs. If you do this, you can use the Gutenberg component `withAPIData` to retrieve the full post data again.
+* The `onSelect` callback receives full post objects, but the value prop expects ID's only. Whilst these are useful for display puposes, you will probably want to save only the IDs, e.g. `setAttributes( { myPosts: posts.map( p => p.id ) } )`. 
 * By default the button has no appearance. To make your button look like a button, you need to pass the `isLarge: true` to the `buttonProps` prop. The default setting (button has no appearance) is useful if you want to make an image or preview of your post clickable. 
