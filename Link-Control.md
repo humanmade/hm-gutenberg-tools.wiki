@@ -1,4 +1,4 @@
-These control components are intended for use in the advanced block settings UI that appears in the sidebar. That means they should be children of the `InspectorControls` component.
+These control components are intended for use in the advanced block settings UI that appears in the sidebar. 
 
 ![image](https://user-images.githubusercontent.com/494927/35820246-f0eff052-0a9c-11e8-9bca-c4e00bc18e50.png)
 
