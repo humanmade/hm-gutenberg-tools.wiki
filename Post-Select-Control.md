@@ -5,7 +5,6 @@ This component is just a wrapper around the [post select button component](https
 All sidebar controls provided by hm-gutenberg-tools are also available globally, as `window.hm.controls`. Its probably worth creating a reference to keep your code simpler.
 
 ```js
-// ES6
 const { PostControl } = hm.controls;
 
 <PostControl
@@ -15,17 +14,6 @@ const { PostControl } = hm.controls;
     btnText={ __( 'Select Page' ) }
     postSelectProps={ { postType: 'page' } }
 />
-
-// ES5
-var PostControl = hm.controls.PostControl;
-
-wp.element.createElement( PostControl, {
-    label: __( 'Linked Page.' ),
-    value: value,
-    onChange: function( value ) { setAttributes( { value: value } ) },
-    btnText: __( 'Select Page' ),
-    postSelectProps: { postType: 'page' },
-} );
 ```
 
 **Notes**
