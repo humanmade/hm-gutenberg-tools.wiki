@@ -6,7 +6,7 @@ This control allows users to select an image, remove a selected image or change 
 
 Example usage: 
 
-```
+```js
 // ES6
 const { ImageControl } = window.hm.controls;
 
@@ -16,14 +16,4 @@ const { ImageControl } = window.hm.controls;
 	value={ attributes.image.id }
 	onChange: image => setAttributes( image } ),
 />
-
-// ES5
-var el = wp.element.createElement;
-var ImageControl = window.hm.controls.ImageControl;
-
-el( ImageControl, {
-	label: 'Image',
-	help: 'Some more description text',
-	value: attributes.image ? attributes.image.id : 0,
-	onChange: function( image ) { setAttributes( { image: image } ) },
-} )
+```
