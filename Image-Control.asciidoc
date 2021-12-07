@@ -7,7 +7,6 @@ This control allows users to select an image, remove a selected image or change 
 Example usage: 
 
 ```js
-// ES6
 const { ImageControl } = window.hm.controls;
 
 <ImageControl
