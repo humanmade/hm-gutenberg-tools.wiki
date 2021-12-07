@@ -13,7 +13,6 @@ The components are available globally as `window.hm.components`  Its probably wo
 You can then use this component exactly as you would any other react component. 
 
 ```js
-// ES6
 const { PostSelectButton } = hm.components;
 const { attributes, setAttributes } = props;
 
@@ -25,18 +24,6 @@ const { attributes, setAttributes } = props;
 >
     { __( 'Button text' ) }
 </PostSelectButton>
-
-// ES5
-var PostSelectButton = hm.components.PostSelectButton;
-
-wp.element.createElement( PostSelectButton, {
-    value: props.attributes.postIds,
-    onSelect: function( posts ) { props.setAttributes( { postIds: _.map( posts, function( post ) {
-        return post.id;
-    } } ) }, 
-    postType: 'page',
-    btnProps: { isLarge: true }, 
-}, __( 'Button Text' ) );
 ```
 
 **Prop Types**
