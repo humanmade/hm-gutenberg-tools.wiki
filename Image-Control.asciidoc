@@ -13,6 +13,6 @@ const { ImageControl } = window.hm.controls;
 	label={ 'Image' }
 	help={ 'Some more description text' }
 	value={ attributes.image.id }
-	onChange={ image => setAttributes( image } ) }
+	onChange={ image => setAttributes( image ) }
 />
 ```
